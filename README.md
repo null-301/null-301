@@ -31,7 +31,7 @@ Student developer building hardware-software integrated systems.
 - Server development with Node.js
 - Artificial neural network quantization (QAT, PTQ)
 
-## Algorithm - Inactive
+## Algorithm
 
 99th place at the 2026 KOI middle school division second round
 
