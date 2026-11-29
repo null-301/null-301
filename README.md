@@ -40,7 +40,7 @@ Student developer building hardware-software integrated systems.
 
 <div align="center">
 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=null301)](https://solved.ac/profile/null301)
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=bluzy72)](https://solved.ac/profile/bluzy72)
 
 </div>
 
